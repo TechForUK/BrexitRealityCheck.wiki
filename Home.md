@@ -18,6 +18,7 @@ Chat-bot platforms
 ------------------
 
 * https://www.botengine.ai/ (already in progress by Franki)
+* https://dialogflow.com/
 * https://www.meya.ai/ (what represent.me uses)
 
 Survey / quiz platforms
