@@ -1,5 +1,7 @@
 Welcome to the BrexitRealityCheck wiki!
 
+**This is obsolete - please see https://github.com/TechForUK/Brexometer**
+
 Inspiration
 ===========
 
